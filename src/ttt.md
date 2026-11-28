@@ -16,7 +16,7 @@ bodyClass: ttt-page
 lavterskel-turneringer, frispill, maling og sosial spilling.  Arrangementet planlegges på
 [Discord](https://discord.gg/N3MX5SHGZ8), og
 holdes på
-[Søndre Skagen Samfunnshus](https://www.tonsberg.kommune.no/tjenester/helse-og-omsorg/aktivitet-og-mestring/aktivitetshusportalen/slagen/).
+[Søndre Slagen Samfunnshus](https://maps.app.goo.gl/pb3T8mqBxYuUhXHa8).
 {.page-hero__lead}
 
 ::: cta-row
@@ -25,7 +25,6 @@ holdes på
 :::
 
 [Meld deg på nå!](https://docs.google.com/forms/d/e/1FAIpQLSelIJVp9hpQSqmlvqBFoLH7CgkkWRU_C3vUWjBJe2rtmXhmgA/viewform)
-
 
 Discord er stedet der nyheter og praktiske detaljer dukker opp først; web oppdaters mer sporadisk.{.muted-note}
 
@@ -37,11 +36,11 @@ Discord er stedet der nyheter og praktiske detaljer dukker opp først; web oppda
 
 # Tønsberg Tabletop Våren 2027 {.page-hero__title style="color: var(--accent-red)"}
 
-23.-25. april 2027 samler vi folk til en helg med
+9.-11. april 2027 samler vi folk til en helg med
 lavterskel-turneringer, frispill, maling og sosial spilling.  Arrangementet planlegges på
 [Discord](https://discord.gg/N3MX5SHGZ8), og
 arrangementet holdes sannsynligvis på
-[Søndre Skagen Samfunnshus](https://www.tonsberg.kommune.no/tjenester/helse-og-omsorg/aktivitet-og-mestring/aktivitetshusportalen/slagen/) - men muligens blir det et nytt og større lokale.
+[Søndre Skagen Samfunnshus](https://maps.app.goo.gl/pb3T8mqBxYuUhXHa8) - men muligens blir det et nytt og større lokale.
 {.page-hero__lead}
 
 ::: cta-row
@@ -50,7 +49,6 @@ arrangementet holdes sannsynligvis på
 :::
 
 [Meld deg på nå!](https://docs.google.com/forms/d/e/1FAIpQLSeYFIk8inWUu65tFm9VwkO_Ivn-gLZezpvk8tVpQXaBeXuX1A/viewform)
-
 
 Discord er stedet der nyheter og praktiske detaljer dukker opp først; web oppdaters mer sporadisk.{.muted-note}
 
@@ -92,7 +90,7 @@ i siste halvdel av oktober, og en i siste halvdel av april.  Snakk med oss på D
 
 ::: div {data-show-after="2026-10-19" data-hide-after="2027-04-26"}
 
-* **Dato:** fredag 23. april til søndag 25. april 2027
+* **Dato:** fredag 9. april til søndag 11. april 2027
 * **Turneringer:** Warhammer 40,000 og Warhammer: The Old World
 * **Turneringsformat:** 2000 poeng, tre kamper à tre timer
 * **Pris:** (ikke avgjort, var 300kr helgepass + 100kr turnering for høst 2026)
