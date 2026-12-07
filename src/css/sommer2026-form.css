@@ -1,36 +1,12 @@
 /* ==========================================================================
    Sommerregistrering 2026 - dedicated form styles
    Loaded only on /forms/sommer2026.html via the extraCss front-matter hook.
-   Uses the same design tokens as style.css (--stone-dark, --accent-*, etc).
+   Uses the design tokens and form building blocks in brand.css.
    ========================================================================== */
 
 #sommer-form h2 {
   font-size: 1.4rem;
   margin: 0 0 12px;
-}
-
-.form-status {
-  display: none;
-  padding: 14px 16px;
-  margin-top: 12px;
-  border: 2px solid var(--stone-dark);
-  font-weight: 700;
-}
-
-.form-status.is-visible {
-  display: block;
-}
-
-.form-status.is-success {
-  background: #e9f5f3;
-  border-color: var(--accent-green);
-  color: #1c5c53;
-}
-
-.form-status.is-error {
-  background: #fdecea;
-  border-color: var(--accent-red);
-  color: #8a1f27;
 }
 
 .form-section {
@@ -42,28 +18,6 @@
 .form-section:last-of-type,
 .form-submit-row {
   border-bottom: none;
-}
-
-.form-field {
-  margin-bottom: 18px;
-}
-
-.form-field label {
-  display: block;
-  font-family: "Bebas Neue", sans-serif;
-  letter-spacing: 0.03em;
-  font-size: 1.05rem;
-  margin-bottom: 6px;
-}
-
-.required-marker {
-  color: var(--accent-red);
-}
-
-.field-hint {
-  color: #5c5c5c;
-  font-size: 0.95rem;
-  margin: 4px 0 14px;
 }
 
 #sommer-form input[type="text"],

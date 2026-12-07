@@ -148,6 +148,8 @@ Fil eller dir | Innhold
 `src/_includes/footer.html` | Det som kommer på slutten av siden.  For øyeblikket reklamen med Tabletopbattle, Outland, og Togbutikken.
 `src/_includes/nav.html` | Nav-bar.  Kommer så langt alltid sammen med `header.html` så burde inkluderes derfra. Se TODO
 `src/_includes/infobox_om_oss.html` | Om oss-box, med HTML-struktur som er litt annerledes enn i `content_body_*.html`.  Burde gjøres om til å ha samme strukture.  TODO
+`src/css/brand.css` | Designsystemet: farger, fonter, comic-paneler, knapper, header-navigasjon og skjemafelt.  Lastes før `style.css` på alle sidene.  **Påmeldingsboten (paamelding.slottsfjellet.org) laster også denne filen direkte fra slottsfjellet.org**, så sjekk den før du endrer navn på eller fjerner klasser her.
+`src/css/style.css` | Sidelayout (hero, grid, tabeller, karusell) og det gamle temaet.  Lastes etter `brand.css`.
 
 ## Markdown og innholdssidene
 

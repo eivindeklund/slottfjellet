@@ -819,36 +819,12 @@ body {
 
 /* ==========================================================================
    Redesign integration styles for live Eleventy pages
+   The design system itself (tokens, panels, buttons, header nav) is in
+   brand.css, loaded before this file. What's here is page layout.
    ========================================================================== */
 
-:root {
-  --stone-light: #f4f1ea;
-  --stone-dark: #2d2d2d;
-  --accent-red: #e63946;
-  --accent-blue: #457b9d;
-  --accent-green: #2a9d8f;
-  --accent-yellow: #ffb703;
-  --border-width: 3px;
-  --shadow-offset: 6px;
-}
-
 body:not(.countdown-page) {
-  background-color: var(--stone-light);
-  color: var(--stone-dark);
-  font-family: "Inter", system-ui, sans-serif;
-  line-height: 1.6;
-  padding: 0;
   padding-top: 220px;
-}
-
-body:not(.countdown-page) h1,
-body:not(.countdown-page) h2,
-body:not(.countdown-page) h3 {
-  font-family: "Bebas Neue", sans-serif;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: var(--stone-dark);
-  line-height: 1.05;
 }
 
 .main-nav {
@@ -857,8 +833,6 @@ body:not(.countdown-page) h3 {
   left: 0;
   right: 0;
   z-index: 1000;
-  background-color: var(--stone-light);
-  border-bottom: var(--border-width) solid var(--stone-dark);
 }
 
 .main-nav__utility {
@@ -880,49 +854,6 @@ body:not(.countdown-page) h3 {
   cursor: pointer;
 }
 
-.main-nav__inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  padding: 10px 20px 18px;
-}
-
-.logo img {
-  height: 110px;
-  width: auto;
-  display: block;
-}
-
-.nav-links {
-  display: flex;
-  flex-wrap: wrap;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  gap: 20px;
-  align-items: center;
-  justify-content: flex-end;
-}
-
-.nav-item {
-  display: flex;
-  align-items: center;
-}
-
-.nav-item > a,
-.dropdown > a {
-  font-family: "Bebas Neue", sans-serif;
-  font-size: 1.2rem;
-  color: var(--stone-dark);
-  text-decoration: none;
-  padding: 5px 10px;
-  border: 2px solid transparent;
-  transition: all 0.2s;
-}
-
-.nav-item > a:hover,
-.dropdown > a:hover,
 body.index-page .nav-link-home,
 body.tirsdag-page .nav-link-tirsdag,
 body.ttt-page .nav-link-ttt,
@@ -934,66 +865,6 @@ body.tradingcardgames-page .nav-link-tradingcardgames {
   background-color: var(--accent-yellow);
   border: 2px solid var(--stone-dark);
   box-shadow: 3px 3px 0 var(--stone-dark);
-}
-
-.dropdown {
-  position: relative;
-}
-
-.dropdown-content {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  min-width: 200px;
-  background: white;
-  border: var(--border-width) solid var(--stone-dark);
-  box-shadow: 5px 5px 0 var(--stone-dark);
-  z-index: 1001;
-}
-
-.dropdown:hover .dropdown-content {
-  display: block;
-}
-
-.dropdown-content a {
-  display: block;
-  padding: 10px;
-  font-size: 1rem;
-  text-decoration: none;
-  border: none !important;
-  color: var(--stone-dark);
-}
-
-.dropdown-content a:hover {
-  background: var(--stone-light);
-  color: var(--accent-blue);
-}
-
-.comic-panel {
-  background: white;
-  border: var(--border-width) solid var(--stone-dark);
-  box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--stone-dark);
-  transition: transform 0.2s ease;
-  overflow: hidden;
-  margin-bottom: 20px;
-  position: relative;
-}
-
-.comic-panel:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 8px 8px 0 var(--accent-blue);
-}
-
-.comic-panel a:not(.card-link-overlay) {
-  position: relative;
-  z-index: 1;
-}
-
-.card-link-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
 }
 
 .page-shell {
@@ -1043,165 +914,6 @@ body.tradingcardgames-page .nav-link-tradingcardgames {
 .page-grid--sidebar {
   grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
   align-items: start;
-}
-
-.panel-body {
-  padding: 24px;
-}
-
-.panel-body > :first-child {
-  margin-top: 0;
-}
-
-.panel-body > :last-child {
-  margin-bottom: 0;
-}
-
-.kicker {
-  display: inline-block;
-  margin-bottom: 10px;
-  padding: 4px 10px;
-  background: var(--accent-yellow);
-  border: 2px solid var(--stone-dark);
-  font-family: "Bebas Neue", sans-serif;
-  letter-spacing: 0.08em;
-}
-
-.muted-note {
-  color: #5c5c5c;
-  font-size: 0.95rem;
-}
-
-.btn-primary,
-.btn-secondary {
-  display: inline-block;
-  padding: 12px 24px;
-  text-decoration: none;
-  font-weight: bold;
-  border: var(--border-width) solid var(--stone-dark);
-  box-shadow: 4px 4px 0 var(--stone-dark);
-  text-transform: uppercase;
-}
-
-.btn-primary {
-  background-color: var(--accent-red);
-  color: white;
-}
-
-.btn-secondary {
-  background-color: white;
-  color: var(--stone-dark);
-}
-
-.btn-primary:active,
-.btn-secondary:active {
-  transform: translate(2px, 2px);
-  box-shadow: 0 0 0 var(--stone-dark);
-}
-
-.nav-btn {
-  padding: 6px 15px !important;
-  font-size: 1.1rem !important;
-  display: inline-flex;
-  align-items: center;
-  line-height: 1;
-  color: white !important;
-}
-
-.cta-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 22px;
-}
-.cta-row p {
-  margin: 0;
-  display: contents;
-}
-
-.highlight-box {
-  background-color: #e9f5f3;
-  border-left: 5px solid var(--accent-green);
-  padding: 15px;
-  margin: 20px 0;
-}
-
-.highlight-box > p:first-child,
-.rule-note > p:first-child,
-.detail-card > p:first-child {
-  margin-top: 0;
-}
-
-.highlight-box > p:last-child,
-.rule-note > p:last-child,
-.detail-card > p:last-child {
-  margin-bottom: 0;
-}
-
-.split-callout {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-}
-
-.detail-card {
-  background: #fcfbf8;
-  border: 2px solid var(--stone-dark);
-  padding: 16px;
-}
-
-.detail-card h3,
-.detail-card h4 {
-  margin-top: 0;
-}
-
-.stat-list,
-.link-list,
-.calendar-list,
-.plain-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.stat-list li,
-.link-list li,
-.calendar-list li,
-.plain-list li {
-  padding: 10px 0;
-  border-bottom: 1px dashed #c9c2b6;
-}
-
-.stat-list li:last-child,
-.link-list li:last-child,
-.calendar-list li:last-child,
-.plain-list li:last-child {
-  border-bottom: none;
-}
-
-.feature-list {
-  padding-left: 20px;
-}
-
-.feature-list li + li {
-  margin-top: 10px;
-}
-
-.pill-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 18px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.pill-list li {
-  background: #f8f4ec;
-  border: 2px solid var(--stone-dark);
-  box-shadow: 3px 3px 0 var(--stone-dark);
-  padding: 8px 12px;
-  font-weight: 700;
 }
 
 .library-entry {
@@ -1287,17 +999,6 @@ body.tradingcardgames-page .nav-link-tradingcardgames {
   background-color: #fcfbf8;
 }
 
-.rule-note {
-  background: #fffbe6;
-  border-left: 10px solid var(--accent-yellow);
-  padding: 20px;
-  margin: 20px 0;
-  font-style: italic;
-  border-top: 2px solid var(--stone-dark);
-  border-right: 2px solid var(--stone-dark);
-  border-bottom: 2px solid var(--stone-dark);
-}
-
 .number-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -1314,13 +1015,6 @@ body.tradingcardgames-page .nav-link-tradingcardgames {
   border: 0;
 }
 
-.footer {
-  background: var(--stone-dark);
-  color: white;
-  padding: 40px 20px;
-  text-align: center;
-}
-
 .footer .partners-wrapper {
   margin-top: 24px;
 }
@@ -1335,6 +1029,8 @@ body.tradingcardgames-page .nav-link-tradingcardgames {
   min-width: 220px;
   padding: 18px;
   margin-bottom: 0;
+  /* .comic-panel's white, which used to beat the old .partner-box grey by coming later in this file */
+  background: white;
 }
 
 .footer .partner-box img {
@@ -1351,23 +1047,9 @@ body.tradingcardgames-page .nav-link-tradingcardgames {
     position: static;
   }
 
-  .main-nav__utility,
-  .main-nav__inner {
+  .main-nav__utility {
     padding-left: 16px;
     padding-right: 16px;
-  }
-
-  .main-nav__inner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .logo img {
-    height: 90px;
-  }
-
-  .nav-links {
-    gap: 12px;
   }
 
   .page-hero__grid,
